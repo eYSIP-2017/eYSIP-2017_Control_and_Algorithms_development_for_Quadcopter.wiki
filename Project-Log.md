@@ -7,4 +7,5 @@ This page contains the log for the daily progress on the project.
 - Tested a basic program on the Nucleo board using online mbed compiler
 
 ### Day 2 - 25th May
-- Installed Eclipse, GNU ARM Toolchain, Windows Build Tools
+- Installed Eclipse for C/C++, GNU ARM Toolchain, Windows Build Tools
+- Installed Debug Tools (OCD), Device Packs for STM32F10XX
