@@ -1,4 +1,3 @@
-# Project Log
 This page contains the log for the daily progress on the project.
 
 ### Day 1 - 24th May 
