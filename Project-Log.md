@@ -14,3 +14,4 @@ This page contains the log for the daily progress on the project.
 - Installed TrueSTUDIO
 - Successfully compiled and flashed the LED program
 - Completed debugging using ST-LINK for the LED program
+- Implemented a simple task scheduler for non-blocking tasks using SysTick
