@@ -11,4 +11,6 @@ This page contains the log for the daily progress on the project.
 - Installed Debug Tools (OCD), Device Packs for STM32F10XX
 
 ### Day 3 - 26th May
-- 
+- Installed TrueSTUDIO
+- Successfully compiled and flashed the LED program
+- Completed debugging using ST-LINK for the LED program
