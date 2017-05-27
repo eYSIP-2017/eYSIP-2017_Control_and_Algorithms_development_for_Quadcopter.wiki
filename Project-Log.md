@@ -17,4 +17,9 @@ This page contains the log for the daily progress on the project.
 - Implemented a simple task scheduler for non-blocking tasks using SysTick
 
 ### Day 4 - 27th May
--
+- Created custom timing libraries for delay_ms() and millis() support
+- Study of various Clock Sources (RCC, RTC, External, PLL) on STM32F103X
+- Study of Advanced Peripheral Buses and various peripherals connected on them
+- Installed STM32CubeMX
+- Developed code for PWM control for all Motors as per the requirement in Pluto Drone Schematic
+- Developed code for all digital GPIO pins used in the Pluto Drone Schematic
