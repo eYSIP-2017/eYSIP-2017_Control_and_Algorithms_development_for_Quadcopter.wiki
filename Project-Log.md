@@ -25,4 +25,10 @@ This page contains the log for the daily progress on the project.
 - Developed code for all digital GPIO pins used in the Pluto Drone Schematic
 
 ### Day 5 - 29th May
-- Developed code UART transmit and receive using interrupts
+- Developed code for UART transmit and receive using interrupts
+- Developed code for I2C protocol
+
+### Day 6 - 30th May
+- Interfaced MPU9250 sensor with STM32 using I2C
+- Created libraries for MPU9250 sensor
+- Created libraries for UART communication
