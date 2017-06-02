@@ -30,5 +30,27 @@ This page contains the log for the daily progress on the project.
 
 ### Day 6 - 30th May
 - Interfaced MPU9250 sensor with STM32 using I2C
-- Created libraries for MPU9250 sensor
-- Created libraries for UART communication
+- Created libraries for I2C communication with the MPU9250 sensor
+- Created libraries for UART communication for priniting different data types on the terminal
+
+### Day 7 - 31st May
+- Obtained raw data from MPU9250 Accelerometer and Gyroscope
+- Obtained filtered data from MPU9250
+- Implemented digital filters for sensor readings
+
+### Day 8 - 1st June
+- Calculated pitch and roll angles from MPU9250 Accelerometer and Gyroscope
+- Implemented a simple complementary filter for sensor fusion
+- Obtained raw data from AK8963 Magnetometer using MPU9250
+- Obtained scaled readings using Magnetometer in milliGauss
+
+### Day 9 - 2nd June
+- Study of performance of various filters and algorithms for sensor fusion  
+- Performed Hard-Iron and Soft-Iron calibration for the Magnetometer
+- Visualized the calibrated data using Matlpotlib on Python
+- Implemented Madgwick's attitude and heading reference system (AHRS) algorithm for sensor fusion  
+
+### Day 10 - 3rd June
+- Obtained perfectly calibrated pitch, roll and yaw angles from the sensors
+- Developed library for telemetry for visualization in Python
+- Visualized all the data using Python and compared performance of various digital filters
