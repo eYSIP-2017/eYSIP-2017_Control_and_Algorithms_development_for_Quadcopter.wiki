@@ -24,8 +24,6 @@ This page contains the log for the daily progress on the project.
 - Installed STM32CubeMX
 - Developed code for PWM control for all Motors as per the requirement in Pluto Drone Schematic
 - Developed code for all digital GPIO pins used in the Pluto Drone Schematic
-  
-  
 
 ## Week 2
 ### Day 5 - 29th May
