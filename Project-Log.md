@@ -1,5 +1,6 @@
 This page contains the log for the daily progress on the project.
 
+## Week 1
 ### Day 1 - 24th May 
 - Study of existing firmware for Quadcopters
 - Brief study on Cleanflight, an Open Source Flight Controller
@@ -24,6 +25,7 @@ This page contains the log for the daily progress on the project.
 - Developed code for PWM control for all Motors as per the requirement in Pluto Drone Schematic
 - Developed code for all digital GPIO pins used in the Pluto Drone Schematic
 
+## Week 2
 ### Day 5 - 29th May
 - Developed code for UART transmit and receive using interrupts
 - Developed code for I2C protocol
