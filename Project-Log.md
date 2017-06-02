@@ -8,7 +8,7 @@ This page contains the log for the daily progress on the project.
 - Tested a basic program on the Nucleo board using online mbed compiler
 
 ### Day 2 - 25th May
-- Installed Eclipse for C/C++, GNU ARM Toolchain, Windows Build Tools
+- Installed Eclipse for C/C++, GNU ARM Tool-chain, Windows Build Tools
 - Installed Debug Tools (ST-LINK), OpenOCD, Device Packs and Drivers for STM32F10XX
 
 ### Day 3 - 26th May
@@ -33,7 +33,7 @@ This page contains the log for the daily progress on the project.
 ### Day 6 - 30th May
 - Interfaced MPU9250 sensor with STM32 using I2C
 - Created libraries for I2C communication with the MPU9250 sensor
-- Created libraries for UART communication for priniting different data types on the terminal
+- Created libraries for UART communication for printing different data types on the terminal
 
 ### Day 7 - 31st May
 - Obtained raw data from MPU9250 Accelerometer and Gyroscope
