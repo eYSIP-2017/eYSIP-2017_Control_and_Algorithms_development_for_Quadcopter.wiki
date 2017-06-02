@@ -26,6 +26,7 @@ This page contains the log for the daily progress on the project.
 - Developed code for all digital GPIO pins used in the Pluto Drone Schematic
   
   
+
 ## Week 2
 ### Day 5 - 29th May
 - Developed code for UART transmit and receive using interrupts
