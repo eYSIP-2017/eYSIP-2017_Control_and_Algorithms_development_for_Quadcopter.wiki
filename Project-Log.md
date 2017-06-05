@@ -1,23 +1,23 @@
 This page contains the log for the daily progress on the project.
 
 ## Week 1
-### Day 1 - 24th May 
+### Day 1 - 24<sup>th</sup> May 
 - Study of existing firmware for Quadcopters
 - Brief study on Cleanflight, an Open Source Flight Controller
 - Components issued: Nucleo F103RB
 - Tested a basic program on the Nucleo board using online mbed compiler
 
-### Day 2 - 25th May
+### Day 2 - 25<sup>th</sup> May
 - Installed Eclipse for C/C++, GNU ARM Tool-chain, Windows Build Tools
 - Installed Debug Tools (ST-LINK), OpenOCD, Device Packs and Drivers for STM32F10XX
 
-### Day 3 - 26th May
+### Day 3 - 26<sup>th</sup> May
 - Installed TrueSTUDIO
 - Successfully compiled and flashed the LED program
 - Completed debugging using ST-LINK for the LED program
 - Implemented a simple task scheduler for non-blocking tasks using SysTick
 
-### Day 4 - 27th May
+### Day 4 - 27<sup>th</sup> May
 - Created custom timing libraries for delay_ms() and millis() support
 - Study of various Clock Sources (RCC, RTC, External, PLL) on STM32F103X
 - Study of Advanced Peripheral Buses and various peripherals connected on them
@@ -26,33 +26,35 @@ This page contains the log for the daily progress on the project.
 - Developed code for all digital GPIO pins used in the Pluto Drone Schematic
 
 ## Week 2
-### Day 5 - 29th May
+### Day 5 - 29<sup>th</sup> May
 - Developed code for UART transmit and receive using interrupts
 - Developed code for I2C protocol
 
-### Day 6 - 30th May
+### Day 6 - 30<sup>th</sup> May
 - Interfaced MPU9250 sensor with STM32 using I2C
 - Created libraries for I2C communication with the MPU9250 sensor
 - Created libraries for UART communication for printing different data types on the terminal
 
-### Day 7 - 31st May
+### Day 7 - 31<sup>st</sup> May
 - Obtained raw data from MPU9250 Accelerometer and Gyroscope
 - Obtained filtered data from MPU9250
 - Implemented digital filters for sensor readings
 
-### Day 8 - 1st June
+### Day 8 - 1<sup>st</sup> June
 - Calculated pitch and roll angles from MPU9250 Accelerometer and Gyroscope
 - Implemented a simple complementary filter for sensor fusion
 - Obtained raw data from AK8963 Magnetometer using MPU9250
 - Obtained scaled readings using Magnetometer in milliGauss
 
-### Day 9 - 2nd June
+### Day 9 - 2<sup>nd</sup> June
 - Study of performance of various filters and algorithms for sensor fusion  
 - Performed Hard-Iron and Soft-Iron calibration for the Magnetometer
 - Visualized the calibrated data using Matlpotlib on Python
 - Implemented Madgwick's attitude and heading reference system (AHRS) algorithm for sensor fusion  
 
-### Day 10 - 3rd June
+### Day 10 - 3<sup>rd</sup> June
 - Obtained perfectly calibrated pitch, roll and yaw angles from the sensors
 - Developed library for telemetry for visualization in Python
-- Visualized all the data using Python and compared performance of various digital filters
+- Visualized all the data using Python
+
+### Day 11 - 5<sup>th</sup> June
