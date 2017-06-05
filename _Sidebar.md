@@ -14,9 +14,9 @@ Project: *Control and Algorithms Development for Quadcopters*
 
 ### Contents
 1. [[Home]]
-    1.1. [[Abstract]]
-    1.2. [[Getting Started]]
+    1. [[Abstract]]
+    2. [[Getting Started]]
 2. [[Project Log]]
-    2.1. [[Week 1]]
-    2.2. [[Week 2]]
-    2.3. [[Week 3]]
+    1. [[Week 1]]
+    2. [[Week 2]]
+    3. [[Week 3]]
