@@ -25,6 +25,8 @@ This page contains the log for the daily progress on the project.
 - Developed code for PWM control for all Motors as per the requirement in Pluto Drone Schematic
 - Developed code for all digital GPIO pins used in the Pluto Drone Schematic
 
+---
+
 ## Week 2
 ### Day 5 - 29<sup>th</sup> May
 - Developed code for UART transmit and receive using interrupts
@@ -57,4 +59,7 @@ This page contains the log for the daily progress on the project.
 - Developed library for telemetry for visualization in Python
 - Visualized all the data using Python
 
+---
+
+## Week 3
 ### Day 11 - 5<sup>th</sup> June
