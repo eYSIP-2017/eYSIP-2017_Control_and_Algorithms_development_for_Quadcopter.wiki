@@ -13,10 +13,10 @@ Project: *Control and Algorithms Development for Quadcopters*
 22<sup>nd</sup> May - 7<sup>th</sup> July
 
 ### Contents
-1. [[Home]]
-    1. [[Abstract]]
-    2. [[Getting Started]]
-2. [[Project Log]]
-    1. [[Week 1]]
-    2. [[Week 2]]
-    3. [[Week 3]]
+1. [[Home]]  
+    1.1. [Abstract](#abstract)  
+    1.2. [[Getting Started]]
+2. [[Project Log]]  
+    2.1. [Week 1](#week-1)  
+    2.2. [Week 2](#week-2)  
+    2.3. [Week 3](#week-3)  
