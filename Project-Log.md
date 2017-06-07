@@ -63,3 +63,17 @@ This page contains the log for the daily progress on the project.
 
 ## Week 3
 ### Day 11 - 5<sup>th</sup> June
+- Prepared LaTeX presentation for progress review
+- 3D visualization of IMU data using OpenGL for Python
+
+### Day 12 - 6<sup>th</sup> June
+- First progress review presentation
+- Study of different methods of flashing programs on STM32
+- Hello World interface using UART bootloader method on STM32F103C8 (Pluto Drone Board)
+
+### Day 13 - 7<sup>th</sup> June
+- Achieved wireless programming using CleanFlight configurator
+- Tested motors and PWM control on Pluto Drone
+- Tested LEDs on Pluto Drone
+- Tested on-board MPU9250 IMU on Pluto Drone
+- Wireless telemetry achieved using ESP8266 and HW Virtual Serial Port software 
