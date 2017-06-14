@@ -77,3 +77,30 @@ This page contains the log for the daily progress on the project.
 - Tested LEDs on Pluto Drone
 - Tested on-board MPU9250 IMU on Pluto Drone
 - Wireless telemetry achieved using ESP8266 and HW Virtual Serial Port software 
+
+### Day 14 - 8<sup>th</sup> June
+- Calibrated IMU sensor on Pluto Drone
+- Implemented MSP Protocol (Transmission)
+
+### Day 15 - 9<sup>th</sup> June
+- Developed libraries for MSP Protocol
+- Created functions for creating and sending frames
+
+### Day 16 - 10<sup>th</sup> June
+- Visualized MSP data using MSP Conf software (Processing based) 
+- Study of Interrupts for serial communication
+- Study of HAL UART library in detail
+
+---
+
+## Week 4
+### Day 17 - 12<sup>th</sup> June
+- Created library for FIFO circular buffer
+- Re-implemented the serial library with buffered communication
+- Implemented callback functions for serial interrupts
+
+### Day 18 - 13<sup>th</sup> June
+- Successfully implemented MSP Protocol for receiving
+- Created functions for parsing MSP frames
+
+### Day 19 - 13<sup>th</sup> June
