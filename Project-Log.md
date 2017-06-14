@@ -80,11 +80,13 @@ This page contains the log for the daily progress on the project.
 
 ### Day 14 - 8<sup>th</sup> June
 - Calibrated IMU sensor on Pluto Drone
-- Implemented MSP Protocol (Transmission)
+- Implemented Multiwii Serial Protocol (Transmission only)
+- Developed modules in Python for MSP communication
 
 ### Day 15 - 9<sup>th</sup> June
 - Developed libraries for MSP Protocol
 - Created functions for creating and sending frames
+- Developed python scripts to automatically generate functions for MSP
 
 ### Day 16 - 10<sup>th</sup> June
 - Visualized MSP data using MSP Conf software (Processing based) 
@@ -100,7 +102,7 @@ This page contains the log for the daily progress on the project.
 - Implemented callback functions for serial interrupts
 
 ### Day 18 - 13<sup>th</sup> June
-- Successfully implemented MSP Protocol for receiving
+- Successfully implemented MSP Protocol for receiving frames
 - Created functions for parsing MSP frames
 
-### Day 19 - 13<sup>th</sup> June
+### Day 19 - 14<sup>th</sup> June
