@@ -106,3 +106,32 @@ This page contains the log for the daily progress on the project.
 - Created functions for parsing MSP frames
 
 ### Day 19 - 14<sup>th</sup> June
+- Interfaced a USB-HID Gamepad Controller using PyGame module
+- Developed a CLI for controlling the drone using Python MSP
+
+### Day 20 - 15<sup>th</sup> June
+- Study of different PID algorithms used in CleanFlight Firmware
+- Developed library for PID computation algorithm
+- Study of PID architectures for Quadcopter control
+
+### Day 21 - 16<sup>th</sup> June
+- Updated PID library to support MSP Callback functions for on-the-fly PID tuning
+- Developed library for motor control
+- Successfully completed initial flight test of the Firmware developed so far (using basic P controller, un-tuned control loop)
+
+### Day 22 - 17<sup>th</sup> June
+- Study of various PID tuning techniques for quadcopters and effect of control parameters
+- Implemented the Parallel (Roll/Pitch/Yaw/Altitude) PID control architecture
+- Updated motor library for PID output power distribution among the 4 brush-less DC motors
+- Analysis of PWM and motor speed characteristics to determine backlash and take-off PWM values for motors
+
+---
+
+## Week 5
+### Day 23 - 19<sup>th</sup> June
+- Set up rig for tuning PID for Quadcopter
+- Developed GUI using Python for PID tuning
+
+### Day 24 - 20<sup>th</sup> June
+- Successfully tuned PID gains for Roll axis
+- Visualized PID  data over MSP using MSP Conf Software
